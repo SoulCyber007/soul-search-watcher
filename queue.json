@@ -1,6 +1,15 @@
 {
-  "generated_at": "2026-11-28T19:05:22.151849+00:00",
-  "count": 0,
+  "generated_at": "2026-11-29T00:46:57.519456+00:00",
+  "count": 1,
   "errors": [],
-  "hits": []
+  "hits": [
+    {
+      "kind": "phish",
+      "url": "http://docusigned.frostmedicals.com/",
+      "host": "docusigned.frostmedicals.com",
+      "why": "brand lure: docusign",
+      "origin": "OpenPhish community feed",
+      "origin_type": "private-sector"
+    }
+  ]
 }
