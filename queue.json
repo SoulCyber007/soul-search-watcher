@@ -1,6 +1,15 @@
 {
-  "generated_at": "2026-11-30T04:26:44.753935+00:00",
-  "count": 0,
+  "generated_at": "2026-11-30T16:01:55.534722+00:00",
+  "count": 1,
   "errors": [],
-  "hits": []
+  "hits": [
+    {
+      "kind": "phish",
+      "url": "http://password.authenticationpaypal.com/",
+      "host": "password.authenticationpaypal.com",
+      "why": "brand lure: paypal",
+      "origin": "OpenPhish community feed",
+      "origin_type": "private-sector"
+    }
+  ]
 }
