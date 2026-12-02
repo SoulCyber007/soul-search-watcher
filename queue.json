@@ -1,6 +1,15 @@
 {
-  "generated_at": "2026-12-01T07:11:10.638009+00:00",
-  "count": 0,
+  "generated_at": "2026-12-02T04:52:44.732766+00:00",
+  "count": 1,
   "errors": [],
-  "hits": []
+  "hits": [
+    {
+      "kind": "phish",
+      "url": "https://sites.google.com/view/cases-auth",
+      "host": "sites.google.com",
+      "why": "brand lure: google",
+      "origin": "OpenPhish community feed",
+      "origin_type": "private-sector"
+    }
+  ]
 }
