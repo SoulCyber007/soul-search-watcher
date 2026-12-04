@@ -1,6 +1,15 @@
 {
-  "generated_at": "2026-12-03T04:43:53.374735+00:00",
-  "count": 0,
+  "generated_at": "2026-12-04T05:47:38.944830+00:00",
+  "count": 1,
   "errors": [],
-  "hits": []
+  "hits": [
+    {
+      "kind": "phish",
+      "url": "http://microsoft-recruiter.br-gru-1.linodeobjects.com/checker.html",
+      "host": "microsoft-recruiter.br-gru-1.linodeobjects.com",
+      "why": "brand lure: microsoft",
+      "origin": "OpenPhish community feed",
+      "origin_type": "private-sector"
+    }
+  ]
 }
