@@ -1,15 +1,6 @@
 {
-  "generated_at": "2026-12-04T14:33:23.808378+00:00",
-  "count": 1,
+  "generated_at": "2026-12-04T22:23:55.458444+00:00",
+  "count": 0,
   "errors": [],
-  "hits": [
-    {
-      "kind": "phish",
-      "url": "https://sites.google.com/view/sbrdetonsfrdevgfremenageur/accueil/",
-      "host": "sites.google.com",
-      "why": "brand lure: google",
-      "origin": "OpenPhish community feed",
-      "origin_type": "private-sector"
-    }
-  ]
+  "hits": []
 }
