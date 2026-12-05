@@ -1,15 +1,6 @@
 {
-  "generated_at": "2026-12-05T13:06:45.127251+00:00",
-  "count": 1,
+  "generated_at": "2026-12-05T21:26:03.532635+00:00",
+  "count": 0,
   "errors": [],
-  "hits": [
-    {
-      "kind": "phish",
-      "url": "https://lamokotivanafamillycashapp.blogspot.com/",
-      "host": "lamokotivanafamillycashapp.blogspot.com",
-      "why": "brand lure: cashapp",
-      "origin": "OpenPhish community feed",
-      "origin_type": "private-sector"
-    }
-  ]
+  "hits": []
 }
