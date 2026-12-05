@@ -1,6 +1,15 @@
 {
-  "generated_at": "2026-12-04T22:23:55.458444+00:00",
-  "count": 0,
+  "generated_at": "2026-12-05T03:45:34.200249+00:00",
+  "count": 1,
   "errors": [],
-  "hits": []
+  "hits": [
+    {
+      "kind": "phish",
+      "url": "https://support-google.help/",
+      "host": "support-google.help",
+      "why": "brand lure: google",
+      "origin": "OpenPhish community feed",
+      "origin_type": "private-sector"
+    }
+  ]
 }
