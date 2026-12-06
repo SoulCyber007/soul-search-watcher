@@ -1,6 +1,39 @@
 {
-  "generated_at": "2026-12-06T11:36:24.922140+00:00",
-  "count": 0,
+  "generated_at": "2026-12-06T20:08:18.001087+00:00",
+  "count": 4,
   "errors": [],
-  "hits": []
+  "hits": [
+    {
+      "kind": "phish",
+      "url": "http://extpaypalupdatenonqs.blogspot.com/",
+      "host": "extpaypalupdatenonqs.blogspot.com",
+      "why": "brand lure: paypal",
+      "origin": "OpenPhish community feed",
+      "origin_type": "private-sector"
+    },
+    {
+      "kind": "phish",
+      "url": "https://www.google.nextstepweb.org/",
+      "host": "www.google.nextstepweb.org",
+      "why": "brand lure: google",
+      "origin": "OpenPhish community feed",
+      "origin_type": "private-sector"
+    },
+    {
+      "kind": "phish",
+      "url": "https://sites.google.com/view/bacoutreseune/accueil/",
+      "host": "sites.google.com",
+      "why": "brand lure: google",
+      "origin": "OpenPhish community feed",
+      "origin_type": "private-sector"
+    },
+    {
+      "kind": "phish",
+      "url": "https://sites.google.com/view/trzr-iostart-en/home",
+      "host": "sites.google.com",
+      "why": "brand lure: google",
+      "origin": "OpenPhish community feed",
+      "origin_type": "private-sector"
+    }
+  ]
 }
