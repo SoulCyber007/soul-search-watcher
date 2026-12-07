@@ -1,23 +1,6 @@
 {
-  "generated_at": "2026-12-07T02:00:06.262701+00:00",
-  "count": 2,
+  "generated_at": "2026-12-07T11:23:37.459055+00:00",
+  "count": 0,
   "errors": [],
-  "hits": [
-    {
-      "kind": "phish",
-      "url": "http://google.nextstepweb.org/",
-      "host": "google.nextstepweb.org",
-      "why": "brand lure: google",
-      "origin": "OpenPhish community feed",
-      "origin_type": "private-sector"
-    },
-    {
-      "kind": "phish",
-      "url": "https://www.paypal-signin.blogspot.com/",
-      "host": "www.paypal-signin.blogspot.com",
-      "why": "brand lure: paypal",
-      "origin": "OpenPhish community feed",
-      "origin_type": "private-sector"
-    }
-  ]
+  "hits": []
 }
