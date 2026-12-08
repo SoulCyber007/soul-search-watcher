@@ -1,6 +1,15 @@
 {
-  "generated_at": "2026-12-08T11:44:20.764444+00:00",
-  "count": 0,
+  "generated_at": "2026-12-08T23:20:55.195729+00:00",
+  "count": 1,
   "errors": [],
-  "hits": []
+  "hits": [
+    {
+      "kind": "phish",
+      "url": "https://paypal.notice-video7876.info/",
+      "host": "paypal.notice-video7876.info",
+      "why": "brand lure: paypal",
+      "origin": "OpenPhish community feed",
+      "origin_type": "private-sector"
+    }
+  ]
 }
