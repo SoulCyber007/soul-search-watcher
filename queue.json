@@ -1,12 +1,36 @@
 {
-  "generated_at": "2026-12-08T23:20:55.195729+00:00",
-  "count": 1,
+  "generated_at": "2026-12-09T07:51:38.684315+00:00",
+  "count": 4,
   "errors": [],
   "hits": [
     {
       "kind": "phish",
-      "url": "https://paypal.notice-video7876.info/",
-      "host": "paypal.notice-video7876.info",
+      "url": "http://accounts.google.analiseja.site/",
+      "host": "accounts.google.analiseja.site",
+      "why": "brand lure: google",
+      "origin": "OpenPhish community feed",
+      "origin_type": "private-sector"
+    },
+    {
+      "kind": "phish",
+      "url": "https://accounts.google.analiseja.site/v3/signin/identifier?continue=https://console.actions.google.analiseja.site/&followup=https://console.actions.google.analiseja.site/&osid=1&passive=1209600&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S-114472506:1796764684617604",
+      "host": "accounts.google.analiseja.site",
+      "why": "brand lure: google",
+      "origin": "OpenPhish community feed",
+      "origin_type": "private-sector"
+    },
+    {
+      "kind": "phish",
+      "url": "https://console.actions.google.analiseja.site/",
+      "host": "console.actions.google.analiseja.site",
+      "why": "brand lure: google",
+      "origin": "OpenPhish community feed",
+      "origin_type": "private-sector"
+    },
+    {
+      "kind": "phish",
+      "url": "https://paypal-verify.pages.dev/login",
+      "host": "paypal-verify.pages.dev",
       "why": "brand lure: paypal",
       "origin": "OpenPhish community feed",
       "origin_type": "private-sector"
