@@ -1,44 +1,20 @@
 {
-  "generated_at": "2026-12-09T23:14:19.112282+00:00",
-  "count": 5,
+  "generated_at": "2026-12-10T11:29:07.007760+00:00",
+  "count": 2,
   "errors": [],
   "hits": [
     {
       "kind": "phish",
-      "url": "https://www.extpaypalupdatenonqs.blogspot.com/",
-      "host": "www.extpaypalupdatenonqs.blogspot.com",
+      "url": "http://paypal-password.blogspot.com/",
+      "host": "paypal-password.blogspot.com",
       "why": "brand lure: paypal",
       "origin": "OpenPhish community feed",
       "origin_type": "private-sector"
     },
     {
       "kind": "phish",
-      "url": "https://console.firebase.google.arroz.site/",
-      "host": "console.firebase.google.arroz.site",
-      "why": "brand lure: google",
-      "origin": "OpenPhish community feed",
-      "origin_type": "private-sector"
-    },
-    {
-      "kind": "phish",
-      "url": "https://docs.google.arroz.site/",
-      "host": "docs.google.arroz.site",
-      "why": "brand lure: google",
-      "origin": "OpenPhish community feed",
-      "origin_type": "private-sector"
-    },
-    {
-      "kind": "phish",
-      "url": "https://accounts.google.arroz.site/v3/signin/identifier?continue=https://ssh.cloud.google.arroz.site/&followup=https://ssh.cloud.google.arroz.site/&osid=1&passive=1209600&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S-1808856512:1796786405220131",
-      "host": "accounts.google.arroz.site",
-      "why": "brand lure: google",
-      "origin": "OpenPhish community feed",
-      "origin_type": "private-sector"
-    },
-    {
-      "kind": "phish",
-      "url": "https://ssh.cloud.google.arroz.site/",
-      "host": "ssh.cloud.google.arroz.site",
+      "url": "https://www.docs.google.arroz.site/",
+      "host": "www.docs.google.arroz.site",
       "why": "brand lure: google",
       "origin": "OpenPhish community feed",
       "origin_type": "private-sector"
