@@ -1,23 +1,6 @@
 {
-  "generated_at": "2026-12-10T11:29:07.007760+00:00",
-  "count": 2,
+  "generated_at": "2026-12-11T04:40:51.951198+00:00",
+  "count": 0,
   "errors": [],
-  "hits": [
-    {
-      "kind": "phish",
-      "url": "http://paypal-password.blogspot.com/",
-      "host": "paypal-password.blogspot.com",
-      "why": "brand lure: paypal",
-      "origin": "OpenPhish community feed",
-      "origin_type": "private-sector"
-    },
-    {
-      "kind": "phish",
-      "url": "https://www.docs.google.arroz.site/",
-      "host": "www.docs.google.arroz.site",
-      "why": "brand lure: google",
-      "origin": "OpenPhish community feed",
-      "origin_type": "private-sector"
-    }
-  ]
+  "hits": []
 }
