@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-14T08:42:37.054647+00:00",
+  "generated_at": "2026-12-15T06:22:06.287066+00:00",
   "count": 1,
   "errors": [],
   "hits": [
     {
       "kind": "phish",
-      "url": "https://www.microsoft-vpshosting.com/",
-      "host": "www.microsoft-vpshosting.com",
+      "url": "https://microsoft.enterprisesupportcenter.com/?k=pQTn2VZ",
+      "host": "microsoft.enterprisesupportcenter.com",
       "why": "brand lure: microsoft",
       "origin": "OpenPhish community feed",
       "origin_type": "private-sector"
