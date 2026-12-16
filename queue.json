@@ -1,15 +1,6 @@
 {
-  "generated_at": "2026-12-15T06:22:06.287066+00:00",
-  "count": 1,
+  "generated_at": "2026-12-16T02:33:51.562259+00:00",
+  "count": 0,
   "errors": [],
-  "hits": [
-    {
-      "kind": "phish",
-      "url": "https://microsoft.enterprisesupportcenter.com/?k=pQTn2VZ",
-      "host": "microsoft.enterprisesupportcenter.com",
-      "why": "brand lure: microsoft",
-      "origin": "OpenPhish community feed",
-      "origin_type": "private-sector"
-    }
-  ]
+  "hits": []
 }
