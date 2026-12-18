@@ -1,31 +1,6 @@
 {
-  "generated_at": "2026-12-18T04:43:28.566995+00:00",
-  "count": 3,
+  "generated_at": "2026-12-18T11:01:11.795472+00:00",
+  "count": 0,
   "errors": [],
-  "hits": [
-    {
-      "kind": "phish",
-      "url": "https://paypallpaymentlinks-oss.github.io/PAYPALLPAYMENTLINKS-/",
-      "host": "paypallpaymentlinks-oss.github.io",
-      "why": "brand lure: paypal",
-      "origin": "OpenPhish community feed",
-      "origin_type": "private-sector"
-    },
-    {
-      "kind": "phish",
-      "url": "http://extpaypalupdatenonqs.blogspot.com/2021/02/?m=1",
-      "host": "extpaypalupdatenonqs.blogspot.com",
-      "why": "brand lure: paypal",
-      "origin": "OpenPhish community feed",
-      "origin_type": "private-sector"
-    },
-    {
-      "kind": "phish",
-      "url": "https://updateyourpasswords.paypalmail.us/",
-      "host": "updateyourpasswords.paypalmail.us",
-      "why": "brand lure: paypal",
-      "origin": "OpenPhish community feed",
-      "origin_type": "private-sector"
-    }
-  ]
+  "hits": []
 }
