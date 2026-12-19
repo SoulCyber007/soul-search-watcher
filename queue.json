@@ -1,6 +1,15 @@
 {
-  "generated_at": "2026-12-18T20:59:30.207267+00:00",
-  "count": 0,
+  "generated_at": "2026-12-19T00:20:33.671836+00:00",
+  "count": 1,
   "errors": [],
-  "hits": []
+  "hits": [
+    {
+      "kind": "phish",
+      "url": "https://346234-google.com/",
+      "host": "346234-google.com",
+      "why": "brand lure: google",
+      "origin": "OpenPhish community feed",
+      "origin_type": "private-sector"
+    }
+  ]
 }
