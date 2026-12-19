@@ -1,39 +1,6 @@
 {
-  "generated_at": "2026-12-19T16:47:11.896923+00:00",
-  "count": 4,
+  "generated_at": "2026-12-19T20:08:01.614087+00:00",
+  "count": 0,
   "errors": [],
-  "hits": [
-    {
-      "kind": "phish",
-      "url": "https://updatepassword.authpaypal.app/",
-      "host": "updatepassword.authpaypal.app",
-      "why": "brand lure: paypal",
-      "origin": "OpenPhish community feed",
-      "origin_type": "private-sector"
-    },
-    {
-      "kind": "phish",
-      "url": "https://www.onedrive-microsoft.1lets3.com/?rid=SVSWeZn",
-      "host": "www.onedrive-microsoft.1lets3.com",
-      "why": "brand lure: microsoft",
-      "origin": "OpenPhish community feed",
-      "origin_type": "private-sector"
-    },
-    {
-      "kind": "phish",
-      "url": "https://secure-paypal.netlify.app/",
-      "host": "secure-paypal.netlify.app",
-      "why": "brand lure: paypal",
-      "origin": "OpenPhish community feed",
-      "origin_type": "private-sector"
-    },
-    {
-      "kind": "phish",
-      "url": "http://zellepaycare.github.io/",
-      "host": "zellepaycare.github.io",
-      "why": "brand lure: zelle",
-      "origin": "OpenPhish community feed",
-      "origin_type": "private-sector"
-    }
-  ]
+  "hits": []
 }
