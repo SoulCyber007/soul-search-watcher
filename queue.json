@@ -1,6 +1,15 @@
 {
-  "generated_at": "2026-12-20T08:39:12.806811+00:00",
-  "count": 0,
+  "generated_at": "2026-12-20T15:09:12.026376+00:00",
+  "count": 1,
   "errors": [],
-  "hits": []
+  "hits": [
+    {
+      "kind": "phish",
+      "url": "https://m365.cloud.microsoft.go.fivestarpf.com/?trysignin=0",
+      "host": "m365.cloud.microsoft.go.fivestarpf.com",
+      "why": "brand lure: microsoft",
+      "origin": "OpenPhish community feed",
+      "origin_type": "private-sector"
+    }
+  ]
 }
