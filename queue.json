@@ -1,31 +1,6 @@
 {
-  "generated_at": "2026-12-21T02:29:36.156056+00:00",
-  "count": 3,
+  "generated_at": "2026-12-21T09:33:57.962048+00:00",
+  "count": 0,
   "errors": [],
-  "hits": [
-    {
-      "kind": "phish",
-      "url": "https://support.microsoft.com.go.fivestarpf.com/en-us/",
-      "host": "support.microsoft.com.go.fivestarpf.com",
-      "why": "brand lure: microsoft",
-      "origin": "OpenPhish community feed",
-      "origin_type": "private-sector"
-    },
-    {
-      "kind": "phish",
-      "url": "http://support.microsoft.com.go.fivestarpf.com/",
-      "host": "support.microsoft.com.go.fivestarpf.com",
-      "why": "brand lure: microsoft",
-      "origin": "OpenPhish community feed",
-      "origin_type": "private-sector"
-    },
-    {
-      "kind": "phish",
-      "url": "https://paypal-sicherheits-check.com/",
-      "host": "paypal-sicherheits-check.com",
-      "why": "brand lure: paypal",
-      "origin": "OpenPhish community feed",
-      "origin_type": "private-sector"
-    }
-  ]
+  "hits": []
 }
