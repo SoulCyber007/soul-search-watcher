@@ -1,63 +1,6 @@
 {
-  "generated_at": "2026-12-24T01:48:06.491648+00:00",
-  "count": 7,
+  "generated_at": "2026-12-24T08:31:25.627673+00:00",
+  "count": 0,
   "errors": [],
-  "hits": [
-    {
-      "kind": "phish",
-      "url": "http://paypal-konto.wasmer.app/",
-      "host": "paypal-konto.wasmer.app",
-      "why": "brand lure: paypal",
-      "origin": "OpenPhish community feed",
-      "origin_type": "private-sector"
-    },
-    {
-      "kind": "phish",
-      "url": "https://owa.login.microsoft-login-flow-connects.eu.cc/access/authenticator/SAhY84neECgyUxN-QO-S6KAmCQN1SxYvjfy6cmjldt0",
-      "host": "owa.login.microsoft-login-flow-connects.eu.cc",
-      "why": "brand lure: microsoft",
-      "origin": "OpenPhish community feed",
-      "origin_type": "private-sector"
-    },
-    {
-      "kind": "phish",
-      "url": "http://google-map.info/Bx4",
-      "host": "google-map.info",
-      "why": "brand lure: google",
-      "origin": "OpenPhish community feed",
-      "origin_type": "private-sector"
-    },
-    {
-      "kind": "phish",
-      "url": "http://google-map.info/d5w",
-      "host": "google-map.info",
-      "why": "brand lure: google",
-      "origin": "OpenPhish community feed",
-      "origin_type": "private-sector"
-    },
-    {
-      "kind": "phish",
-      "url": "http://google-map.info/sig",
-      "host": "google-map.info",
-      "why": "brand lure: google",
-      "origin": "OpenPhish community feed",
-      "origin_type": "private-sector"
-    },
-    {
-      "kind": "phish",
-      "url": "http://google-map.info/TsH",
-      "host": "google-map.info",
-      "why": "brand lure: google",
-      "origin": "OpenPhish community feed",
-      "origin_type": "private-sector"
-    },
-    {
-      "kind": "phish",
-      "url": "http://google-map.info/8lD",
-      "host": "google-map.info",
-      "why": "brand lure: google",
-      "origin": "OpenPhish community feed",
-      "origin_type": "private-sector"
-    }
-  ]
+  "hits": []
 }
