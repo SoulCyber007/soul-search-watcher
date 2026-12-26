@@ -1,31 +1,6 @@
 {
-  "generated_at": "2026-12-26T15:09:04.294279+00:00",
-  "count": 3,
+  "generated_at": "2026-12-26T19:37:11.207781+00:00",
+  "count": 0,
   "errors": [],
-  "hits": [
-    {
-      "kind": "phish",
-      "url": "https://sites.google.com/view/agri-kvs/accueil/",
-      "host": "sites.google.com",
-      "why": "brand lure: google",
-      "origin": "OpenPhish community feed",
-      "origin_type": "private-sector"
-    },
-    {
-      "kind": "phish",
-      "url": "https://verifpaypal.wasmer.app/",
-      "host": "verifpaypal.wasmer.app",
-      "why": "brand lure: paypal",
-      "origin": "OpenPhish community feed",
-      "origin_type": "private-sector"
-    },
-    {
-      "kind": "phish",
-      "url": "http://www.accounts-google.site/",
-      "host": "www.accounts-google.site",
-      "why": "brand lure: google",
-      "origin": "OpenPhish community feed",
-      "origin_type": "private-sector"
-    }
-  ]
+  "hits": []
 }
