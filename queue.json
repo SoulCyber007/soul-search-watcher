@@ -1,6 +1,31 @@
 {
-  "generated_at": "2026-12-28T09:32:16.613424+00:00",
-  "count": 0,
+  "generated_at": "2026-12-28T20:40:56.455340+00:00",
+  "count": 3,
   "errors": [],
-  "hits": []
+  "hits": [
+    {
+      "kind": "phish",
+      "url": "https://paypal.wasmer.app/",
+      "host": "paypal.wasmer.app",
+      "why": "brand lure: paypal",
+      "origin": "OpenPhish community feed",
+      "origin_type": "private-sector"
+    },
+    {
+      "kind": "phish",
+      "url": "http://paypal-flax-three.vercel.app/",
+      "host": "paypal-flax-three.vercel.app",
+      "why": "brand lure: paypal",
+      "origin": "OpenPhish community feed",
+      "origin_type": "private-sector"
+    },
+    {
+      "kind": "phish",
+      "url": "https://sites.google.com/view/trezor-safe-3",
+      "host": "sites.google.com",
+      "why": "brand lure: google",
+      "origin": "OpenPhish community feed",
+      "origin_type": "private-sector"
+    }
+  ]
 }
