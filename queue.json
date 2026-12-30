@@ -1,6 +1,22 @@
 {
-  "generated_at": "2026-12-29T20:19:18.843093+00:00",
-  "count": 0,
+  "generated_at": "2026-12-30T01:28:37.308495+00:00",
+  "count": 1,
   "errors": [],
-  "hits": []
+  "hits": [
+    {
+      "kind": "advisory",
+      "id": "GHSA-7vx5-x39w-q24g",
+      "cve": "CVE-2021-32790",
+      "severity": "medium",
+      "title": "WooCommerce: Blind SQL Injection in Authenticated Webhook Search API",
+      "matched": [
+        "WordPress"
+      ],
+      "url": "https://github.com/advisories/GHSA-7vx5-x39w-q24g",
+      "published": "2026-12-29T22:57:15Z",
+      "origin": "GitHub Advisory Database",
+      "origin_type": "private-sector",
+      "epss": 0.0126
+    }
+  ]
 }
