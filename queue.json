@@ -1,15 +1,6 @@
 {
-  "generated_at": "2026-12-30T16:27:49.292588+00:00",
-  "count": 1,
+  "generated_at": "2026-12-30T22:23:25.361560+00:00",
+  "count": 0,
   "errors": [],
-  "hits": [
-    {
-      "kind": "phish",
-      "url": "https://sites.google.com/view/ftysgxht/home",
-      "host": "sites.google.com",
-      "why": "brand lure: google",
-      "origin": "OpenPhish community feed",
-      "origin_type": "private-sector"
-    }
-  ]
+  "hits": []
 }
